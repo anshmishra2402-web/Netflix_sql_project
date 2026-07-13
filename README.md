@@ -1,1 +1,1 @@
-# Netflix_sql_project
+# Netflix movies and TV Shoes Data Analysis using SQL
